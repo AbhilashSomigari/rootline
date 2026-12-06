@@ -19,3 +19,6 @@ dashboard/*.tsbuildinfo
 PROGRESS.md
 PROJECT_REPORT.md
 CLAUDE.md
+
+# Local-only notes (project-knowledge skill)
+.personal/

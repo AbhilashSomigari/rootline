@@ -80,6 +80,8 @@ Caveats:
 
 ## Repository layout
 
+Design and project docs: [architecture](docs/ARCHITECTURE.md), [tech stack](docs/TECH_STACK.md), [decisions](docs/DECISIONS.md), [roadmap](docs/ROADMAP.md), [changelog](docs/CHANGELOG.md).
+
 ```text
 rootline/
 ├── agent/
@@ -102,7 +104,7 @@ rootline/
 │   ├── baseline.py
 │   └── runner.py
 ├── dashboard/              # Next.js evaluation dashboard
-├── docs/                   # README assets (dashboard screenshot)
+├── docs/                   # architecture, decisions, roadmap, changelog
 ├── infra/
 │   ├── prometheus/
 │   ├── grafana/
